@@ -3088,7 +3088,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:2.328s">
 
     <title>
@@ -3462,7 +3462,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:2.649s">
 
     <title>
@@ -3615,7 +3615,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:2.581s">
 
     <title>
@@ -3683,7 +3683,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:2.78s">
 
     <title>
@@ -3972,11 +3972,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:2.853s">
 
     <title>
-        5 contributions
+        19 contributions
         on 2026-07-13
     </title>
 
@@ -3989,11 +3989,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:2.902s">
 
     <title>
-        5 contributions
+        16 contributions
         on 2026-07-14
     </title>
 
@@ -4006,11 +4006,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:2.952s">
 
     <title>
-        5 contributions
+        15 contributions
         on 2026-07-15
     </title>
 
@@ -4170,17 +4170,17 @@ text.total {
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="546"
     y="120"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#0e4429"
     style="animation-delay:3.192s">
 
     <title>
-        0 contributions
+        2 contributions
         on 2026-07-25
     </title>
 
@@ -4238,102 +4238,102 @@ text.total {
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="562"
     y="72"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#0e4429"
     style="animation-delay:3.133s">
 
     <title>
-        0 contributions
+        8 contributions
         on 2026-07-29
     </title>
 
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="562"
     y="88"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#006d32"
     style="animation-delay:3.183s">
 
     <title>
-        0 contributions
+        13 contributions
         on 2026-07-30
     </title>
 
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="562"
     y="104"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#0e4429"
     style="animation-delay:3.232s">
 
     <title>
-        0 contributions
+        4 contributions
         on 2026-07-31
     </title>
 
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="562"
     y="120"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#26a641"
     style="animation-delay:3.282s">
 
     <title>
-        0 contributions
+        24 contributions
         on 2026-08-01
     </title>
 
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="578"
     y="24"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#006d32"
     style="animation-delay:3.074s">
 
     <title>
-        0 contributions
+        16 contributions
         on 2026-08-02
     </title>
 
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="578"
     y="40"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#0e4429"
     style="animation-delay:3.124s">
 
     <title>
-        0 contributions
+        4 contributions
         on 2026-08-03
     </title>
 
@@ -4401,7 +4401,7 @@ text.total {
     style="animation-delay:3.323s">
 
     <title>
-        1 contributions
+        2 contributions
         on 2026-08-07
     </title>
 
@@ -4414,11 +4414,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#26a641"
     style="animation-delay:3.373s">
 
     <title>
-        10 contributions
+        30 contributions
         on 2026-08-08
     </title>
 
@@ -4435,7 +4435,7 @@ text.total {
     style="animation-delay:3.165s">
 
     <title>
-        3 contributions
+        11 contributions
         on 2026-08-09
     </title>
 
@@ -4448,11 +4448,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.214s">
 
     <title>
-        2 contributions
+        14 contributions
         on 2026-08-10
     </title>
 
@@ -4465,11 +4465,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.264s">
 
     <title>
-        6 contributions
+        16 contributions
         on 2026-08-11
     </title>
 
@@ -4499,28 +4499,28 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.363s">
 
     <title>
-        5 contributions
+        15 contributions
         on 2026-08-13
     </title>
 
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="594"
     y="104"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#006d32"
     style="animation-delay:3.413s">
 
     <title>
-        0 contributions
+        14 contributions
         on 2026-08-14
     </title>
 
@@ -4533,11 +4533,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#26a641"
     style="animation-delay:3.463s">
 
     <title>
-        12 contributions
+        28 contributions
         on 2026-08-15
     </title>
 
@@ -4561,17 +4561,17 @@ text.total {
 </rect>
 
 <rect
-    class="c"
+    class="c g"
     x="610"
     y="40"
     width="13"
     height="13"
     rx="2.5"
-    fill="#161b22"
+    fill="#0e4429"
     style="animation-delay:3.305s">
 
     <title>
-        0 contributions
+        10 contributions
         on 2026-08-17
     </title>
 
@@ -4588,7 +4588,7 @@ text.total {
     style="animation-delay:3.354s">
 
     <title>
-        3 contributions
+        11 contributions
         on 2026-08-18
     </title>
 
@@ -4737,11 +4737,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#39d353"
     style="animation-delay:3.544s">
 
     <title>
-        12 contributions
+        52 contributions
         on 2026-08-27
     </title>
 
@@ -4758,7 +4758,7 @@ text.total {
     style="animation-delay:3.594s">
 
     <title>
-        14 contributions
+        18 contributions
         on 2026-08-28
     </title>
 
@@ -4788,11 +4788,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#26a641"
     style="animation-delay:3.436s">
 
     <title>
-        8 contributions
+        34 contributions
         on 2026-08-30
     </title>
 
@@ -5030,7 +5030,7 @@ text.total {
     style="animation-delay:3.617s">
 
     <title>
-        24 contributions
+        27 contributions
         on 2026-09-13
     </title>
 
@@ -5060,11 +5060,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#39d353"
     style="animation-delay:3.716s">
 
     <title>
-        13 contributions
+        43 contributions
         on 2026-09-15
     </title>
 
@@ -5094,11 +5094,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#26a641"
     style="animation-delay:3.816s">
 
     <title>
-        15 contributions
+        26 contributions
         on 2026-09-17
     </title>
 
@@ -5115,7 +5115,7 @@ text.total {
     style="animation-delay:3.865s">
 
     <title>
-        12 contributions
+        17 contributions
         on 2026-09-18
     </title>
 
@@ -5128,11 +5128,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.915s">
 
     <title>
-        5 contributions
+        13 contributions
         on 2026-09-19
     </title>
 
@@ -5145,11 +5145,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.707s">
 
     <title>
-        10 contributions
+        16 contributions
         on 2026-09-20
     </title>
 
@@ -5162,11 +5162,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.757s">
 
     <title>
-        6 contributions
+        12 contributions
         on 2026-09-21
     </title>
 
@@ -5179,11 +5179,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.807s">
 
     <title>
-        1 contributions
+        12 contributions
         on 2026-09-22
     </title>
 
@@ -5200,7 +5200,7 @@ text.total {
     style="animation-delay:3.856s">
 
     <title>
-        1 contributions
+        9 contributions
         on 2026-09-23
     </title>
 
@@ -5217,7 +5217,7 @@ text.total {
     style="animation-delay:3.906s">
 
     <title>
-        7 contributions
+        11 contributions
         on 2026-09-24
     </title>
 
@@ -5230,11 +5230,11 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#0e4429"
+    fill="#006d32"
     style="animation-delay:3.956s">
 
     <title>
-        8 contributions
+        12 contributions
         on 2026-09-25
     </title>
 
@@ -5268,7 +5268,7 @@ text.total {
     style="animation-delay:3.797s">
 
     <title>
-        14 contributions
+        16 contributions
         on 2026-09-27
     </title>
 
@@ -5506,7 +5506,7 @@ text.total {
     style="animation-delay:3.978s">
 
     <title>
-        35 contributions
+        37 contributions
         on 2026-10-11
     </title>
 
@@ -5723,7 +5723,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:4.367s">
 
     <title>
@@ -6233,7 +6233,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:4.571s">
 
     <title>
@@ -6250,7 +6250,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#39d353"
+    fill="#26a641"
     style="animation-delay:4.62s">
 
     <title>
@@ -6373,7 +6373,7 @@ text.total {
     style="animation-delay:4.711s">
 
     <title>
-        5 contributions
+        8 contributions
         on 2026-12-01
     </title>
 
@@ -6543,8 +6543,25 @@ text.total {
     style="animation-delay:4.95s">
 
     <title>
-        12 contributions
+        13 contributions
         on 2026-12-11
+    </title>
+
+</rect>
+
+<rect
+    class="c g"
+    x="866"
+    y="120"
+    width="13"
+    height="13"
+    rx="2.5"
+    fill="#006d32"
+    style="animation-delay:5.0s">
+
+    <title>
+        12 contributions
+        on 2026-12-12
     </title>
 
 </rect>
@@ -6557,7 +6574,7 @@ text.total {
     class="total"
     x="34"
     y="163">
-    2,867 contributions in the last year
+    3,268 contributions in the last year
 </text>
 
 
