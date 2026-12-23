@@ -1830,7 +1830,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:1.225s">
 
     <title>
@@ -2612,7 +2612,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:1.967s">
 
     <title>
@@ -3088,7 +3088,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:2.328s">
 
     <title>
@@ -3105,7 +3105,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:2.378s">
 
     <title>
@@ -3139,7 +3139,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:2.22s">
 
     <title>
@@ -3496,7 +3496,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#39d353"
+    fill="#26a641"
     style="animation-delay:2.491s">
 
     <title>
@@ -3530,7 +3530,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:2.59s">
 
     <title>
@@ -3547,7 +3547,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:2.64s">
 
     <title>
@@ -3598,7 +3598,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:2.532s">
 
     <title>
@@ -4057,7 +4057,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:3.101s">
 
     <title>
@@ -4924,7 +4924,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:3.576s">
 
     <title>
@@ -4941,7 +4941,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:3.626s">
 
     <title>
@@ -4992,7 +4992,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:3.775s">
 
     <title>
@@ -5196,7 +5196,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#39d353"
+    fill="#26a641"
     style="animation-delay:3.856s">
 
     <title>
@@ -5383,7 +5383,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:3.888s">
 
     <title>
@@ -5434,7 +5434,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:4.037s">
 
     <title>
@@ -6046,7 +6046,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#26a641"
+    fill="#006d32"
     style="animation-delay:4.539s">
 
     <title>
@@ -6114,7 +6114,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#006d32"
+    fill="#0e4429"
     style="animation-delay:4.48s">
 
     <title>
@@ -6403,7 +6403,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#39d353"
+    fill="#26a641"
     style="animation-delay:4.81s">
 
     <title>
@@ -6420,7 +6420,7 @@ text.total {
     width="13"
     height="13"
     rx="2.5"
-    fill="#39d353"
+    fill="#26a641"
     style="animation-delay:4.86s">
 
     <title>
@@ -6492,8 +6492,25 @@ text.total {
     style="animation-delay:4.801s">
 
     <title>
-        38 contributions
+        48 contributions
         on 2026-12-22
+    </title>
+
+</rect>
+
+<rect
+    class="c"
+    x="866"
+    y="72"
+    width="13"
+    height="13"
+    rx="2.5"
+    fill="#161b22"
+    style="animation-delay:4.851s">
+
+    <title>
+        0 contributions
+        on 2026-12-23
     </title>
 
 </rect>
@@ -6506,7 +6523,7 @@ text.total {
     class="total"
     x="34"
     y="163">
-    3,490 contributions in the last year
+    3,500 contributions in the last year
 </text>
 
 
